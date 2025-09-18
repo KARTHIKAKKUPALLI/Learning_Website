@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AKademyQuest - Education Courses</title>
+  <link rel="icon" type="image/x-icon" href="./logo_image.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .top-bar {
+      background: #1c1c3c;
+      color: white;
+      padding: 5px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    .top-bar span {
+      margin-right: 15px;
+    }
+
+    .top-bar a {
+      color: white;
+      margin-left: 10px;
+      text-decoration: none;
+    }
+
+    header {
+      background: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #2c3e50;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+   
+    .hero {
+      background: linear-gradient(to bottom, rgba(0, 0, 255, 0.3), rgba(0, 0, 255, 0.7)), url('./wes-hicks-4-EeTnaC1S4-unsplash.jpg') center/cover;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+   
+.hero h1 {
+    font-size: 48px;
+    margin:10px 0;
+    color: #fff; 
+}
+
+.hero p {
+    font-size: 20px;
+    color: #fff; 
+}
+
+.search-bar {
+    background: #fff;
+    padding: 10px 18px 10px 18px;
+    display: inline-block;
+    margin-top: 30px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar select,
+.search-bar input {
+    padding: 14px 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px; 
+    font-size: 16px; 
+    width: 200px; 
+    vertical-align: middle; 
+}
+
+.search-bar button {
+    padding: 10px 20px; 
+    background: #e74c3c; 
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    vertical-align: middle;
+    transition: background 0.3s; 
+}
+
+.search-bar button:hover {
+    background: #c0392b; 
+}
+
+.search-bar select:focus,
+.search-bar input:focus,
+.search-bar button:focus {
+    outline: none; 
+    box-shadow: 0 0 5px rgba(231, 76, 60, 0.5);
+}
+
+.search-bar input::placeholder {
+    font-size: 15px;
+    color: #999; 
+}
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 40px 20px;
+      background-color: #f9f9f9;
+      align-items: center;
+    }
+
+    .about-img {
+      flex: 1;
+      text-align: center;
+    }
+
+    .about-img img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+
+    .about-content {
+      flex: 2;
+      padding: 20px;
+    }
+
+    .about-content h2 {
+      color: #2c3e50;
+      font-size: 28px;
+    }
+
+    .about-content p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .stat-box {
+      flex: 1;
+      min-width: 200px;
+      background-color: #3498db;
+      color: white;
+      padding: 20px;
+      margin: 10px;
+      text-align: center;
+      border-radius: 8px;
+    }
+
+    .stat-box h3 {
+      font-size: 28px;
+      margin: 0;
+    }
+
+    .stat-box p {
+      margin: 5px 0 0;
+      font-size: 16px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #2980b9;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+     td {
+      padding: 20px;
+      vertical-align: top;
+    }
+
+    h3 {
+      color: white;
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin: 10px 0;
+    }
+
+    ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    ul li a:hover {
+      color: #00d9ff; 
+      
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-bar">
+    <div>
+      <span>📞 +91 9391128044</span>
+      <span>📧 info@example.com</span>
+    </div>
+    <div>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">YouTube</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="logo">📘 AKademyQuest</div>
+    <nav style="margin-right: 500px;">
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    
+  </header>
+
+  
+
+<section class="hero">
+    <p>Learn From Home</p>
+    <h1>Education Courses</h1>
+    <div class="search-bar">
+        <form method="get" action="#courses">
+            <label for="courseSelect">Choose a course:</label>
+            <select name="dummy" id="courseSelect" onchange="this.form.action=this.value;">
+                <option value="#courses">All Courses</option>
+                <option value="html.html">HTML</option>
+                <option value="css.html">CSS</option>
+                <option value="bootstrap.html">Bootstrap</option>
+                <option value="js.html">JavaScript</option>
+                <option value="java.html">Java</option>
+                <option value="c.html">C</option>
+                <option value="python.html">Python</option>
+            </select>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</section>
+
+
+
+
+  <section class="about-section">
+    <div class="about-img">
+      <img src="./wes-hicks-4-EeTnaC1S4-unsplash.jpg" alt="Students">
+    </div>
+    <div class="about-content">
+      <h2>Welcome to AKademyQuest - Your Learning Journey Starts Here</h2>
+      <p>
+        At AKademyQuest, we are dedicated to providing high-quality online education tailored to every learner's needs.
+        Our innovative courses and expert instructors empower students to achieve their goals from anywhere in the
+        world.
+      </p>
+      <div class="stats">
+        <div class="stat-box">
+          <h3>20</h3>
+          <p>Available Subjects</p>
+        </div>
+        <div class="stat-box">
+          <h3>15</h3>
+          <p>Online Courses</p>
+        </div>
+        <div class="stat-box">
+          <h3>20</h3>
+          <p>Skilled Instructors</p>
+        </div>
+        <div class="stat-box">
+          <h3>150</h3>
+          <p>Happy Students</p>
+        </div>
+      </div>
+      <a class="cta-button" href="#courses">Explore Our Courses</a>
+    </div>
+  </section>
+  <title>Why Choose AKademyQuest</title>
+  <table width="100%" cellspacing="20">
+    <tr>
+      <td colspan="2">
+        <h1 id="about" style="color:red; margin-left: 45%;">Why Choose Us?</h3>
+          <h2 style="margin-left: 40%;">Why You Should Start Learning with Us?
+        </h1>
+        <p style="margin-left: 20px; font-size: 18px;">Discover why AKademyQuest is the perfect place to start your
+          educational journey
+          with expert-led courses
+          <br>and flexible learning options tailored to your success.<br>
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="60%" style="font-size: 18px;">
+        <table cellpadding="10">
+          <tr>
+            <td style="font-size: 24px;">🎓</td>
+            <td>
+              <b style="font-size: 22px;">Skilled Instructors</b><br>
+              Learn from highly qualified instructors with years of experience in their fields.
+            </td>
+          </tr>
+          <tr>
+            <td style="font-size: 24px;">📜</td>
+            <td>
+              <b style="font-size: 20px;">International Certificate</b><br>
+              Earn globally recognized certificates to boost your career.
+            </td>
+          </tr>
+          <tr>
+            <td style="font-size: 24px;">💻</td>
+            <td>
+              <b style="font-size: 20px;">Online Classes</b><br>
+              Access high-quality education from anywhere, anytime.
+            </td>
+          </tr>
+        </table>
+      </td>
+
+      <td valign="top">
+        <img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238" alt="Woman with Books" width="90%"
+          style="margin-top: -50px;">
+      </td>
+    </tr>
+  </table>
+  <section id="courses">
+  <h1 id="courses" style="color:red;margin-left: 45%;">Our Courses</h3>
+    <h2 style="margin-left: 40%;">Checkout New Releases Of Our Courses
+  </h1>
+  <table width="100%" cellspacing="10">
+    <tr>
+      <td id="html" align="center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6935wo8bLZh5FeafJEffqWKDOpNpx6UE5bg&s"
+          width="180" height="180"><br>
+        <b>HTML Course</b><br>
+        Instructor: Mosh Hamedani<br>
+        ⭐ 4.8 (280)<br>
+        <a href="./HTML5NotesForProfessionals.pdf"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">View
+          Course</a><br>
+        <a href="https://youtu.be/qz0aGYrrlhU?si=xKwI7ZiMSFknGlIF" target="_blank"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">Watch
+          Video</a>
+      </td>
+      <td id="css" align="center">
+        <img src="https://cdn.freebiesupply.com/logos/large/2x/css3-logo-svg-vector.svg" width="250" height="180"><br>
+        <b>CSS Course</b><br>
+        Instructor: Chris <br>
+        ⭐ 4.2 (300)<br>
+        <a href="./CSSNotesForProfessionals.pdf"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">View
+          Course</a><br>
+        <a href="https://youtu.be/wRNinF7YQqQ?si=ZONSsLlxYcSho866" target="_blank"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">Watch
+          Video</a>
+      </td>
+      <td id="bootstrap" align="center">
+        <img src="https://images.seeklogo.com/logo-png/38/2/bootstrap-5-logo-png_seeklogo-386607.png" width="190"><br>
+        <b>Bootstrap Course</b><br>
+        Instructor: Beau Carnes<br>
+        ⭐ 4.5 (250)<br>
+        <a href="./Bootstrap-Cheat-Sheet-websitesetup.org_.pdf"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">View
+          Course</a><br>
+        <a href="https://youtu.be/-qfEOE4vtxE?si=UjngJaI8Y_cwZZu6" target="_blank"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">Watch
+          Video</a>
+      </td>
+      <td id="javascript" align="center">
+        <img src="https://logos-world.net/wp-content/uploads/2023/02/JavaScript-Logo.png" width="270" height="200"><br>
+        <b>JavaScript Course</b><br>
+        Instructor: Mosh Hamedani<br>
+        ⭐ 4.5 (250)<br>
+        <a href="./JavaScript-Handwritten-Notes.pdf"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">View
+          Course</a><br>
+        <a href="https://youtu.be/W6NZfCO5SIk?si=TcLPrghj6L3uyEkW" target="_blank"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">Watch
+          Video</a>
+      </td>
+    </tr>
+    <tr>
+      <td id="dsa" align="center">
+        <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240213174747/dsa-new.webp" width="270"
+          height="200px"><br>
+        <b>DSA Course</b><br>
+        Instructor: Mosh Hamedani<br>
+        ⭐ 4.3 (360)<br>
+        <a href="./DSA-Handwritten-Notes.pdf"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">View
+          Course</a><br>
+        <a href="https://youtu.be/BBpAmxU_NQo?si=M-d_2T_PJ5t_sOzU" target="_blank"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">Watch
+          Video</a>
+      </td>
+      <td id="java" align="center">
+        <img
+          src="https://cdn.iconscout.com/icon/free/png-256/free-java-logo-icon-download-in-svg-png-gif-file-formats--wordmark-programming-language-pack-logos-icons-1174953.png?f=webp"
+          width="200"><br>
+        <b>Java Course</b><br>
+        Instructor: Mosh Hamedani<br>
+        ⭐ 4.0 (253)<br>
+        <a href="./OWN JAVA NOTES BY ABDULBASID.pdf"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">View
+          Course</a><br>
+        <a href="https://youtu.be/eIrMbAQSU34?si=eCvL9ZYkekvPp7qP" target="_blank"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">Watch
+          Video</a>
+      </td>
+      <td id="python" align="center">
+        <img src="https://images.icon-icons.com/2699/PNG/512/python_vertical_logo_icon_168039.png" width="200"><br>
+        <b>Python Course</b><br>
+        Instructor: Mosh Hamedani<br>
+        ⭐ 4.6 (186)<br>
+        <a href="./Introduction To Python .pdf"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">View
+          Course</a><br>
+        <a href="https://youtu.be/K5KVEU3aaeQ?si=B-eSOnPaIZvrtQvS" target="_blank"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">Watch
+          Video</a>
+      </td>
+      <td id="c" align="center">
+        <img src="https://www.khmer168.com/wp-content/uploads/2024/01/c-tutorial-for-beginners.png" width="250"><br>
+        <b>C Programming</b><br>
+        Instructor: Chris<br>
+        ⭐ 5.0(200)<br>
+        <a href="./C Handwritten Notes.pdf"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">View
+          Course</a><br>
+        <a href="https://youtu.be/KJgsSFOSQv0?si=imcR2tRfRtCjC798" target="_blank"
+          style="display: inline-block; margin: 10px 5px; padding: 10px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 4px; font-size: 1em;">Watch
+          Video</a>
+      </td>
+    </tr>
+    
+  </table>
+  </section>
+  <table width="100%" border="0" cellspacing="20">
+    <tr>
+      <td valign="top" width="50%">
+        <h1 id="reviews" style="color: red;margin-left: 45%;">TESTIMONIAL</h3>
+          <h2 style="margin-left: 40%;">What Say Our Students
+        </h1>
+        <p style="margin-left: 20%;">Discover how our courses have transformed lives and empowered learners to achieve
+          their goals. Our students
+          share their experiences, highlighting the impact of our engaging content and supportive community. Join them
+          in unlocking your potential today!</p>
+      </td>
+      <td valign="top" width="50%" style="background-color: #f2f2f2; padding: 20px;">
+        <table width="100%" cellspacing="10">
+          <tr>
+            <td colspan="2" style="font-size: 30px;">💬</td>
+          </tr>
+          <tr>
+            <td colspan="2">
+              <p>"Mosh’s HTML Course was a game-changer! I built my first website in 6 days.</p>
+            </td>
+          </tr>
+          <tr>
+            <td width="70">
+              <img src="./WhatsApp Image 2025-06-22 at 23.43.51_b5b8844a.jpg" width="90" height="90"
+                alt="Student Photo">
+            </td>
+            <td>
+              <b>Babji</b><br>
+              Web Design
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+
+  <table width="100%" cellpadding="20" border="0">
+    <tr>
+      <td colspan="2">
+        <h1 id="contact" style="color:red;margin-left: 45% ;">Need Help?</h3>
+          <h2 style="margin-left: 44%;">Send Us A Message
+        </h1>
+      </td>
+    </tr>
+    <tr>
+
+      <td width="30%" valign="top">
+        <table cellpadding="10">
+          <tr>
+            <td>📍</td>
+            <td>
+              <b>Our Location</b><br>
+              Yelahanka , Bengaluru
+            </td>
+          </tr>
+          <tr>
+            <td>📞</td>
+            <td>
+              <b>Call Us</b><br>
+              +91 9391128044
+            </td>
+          </tr>
+          <tr>
+            <td>✉️</td>
+            <td>
+              <b>Email Us</b><br>
+              info@example.com
+            </td>
+          </tr>
+        </table>
+      </td>
+
+
+      <td valign="top">
+        <form>
+          <table cellpadding="10" width="100%">
+            <tr>
+              <td><label for="name">Your Name</label><br>
+                <input type="text" id="name" name="name" size="40">
+              </td>
+              <td><label for="email">Your Email</label><br>
+                <input type="email" id="email" name="email" size="40">
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <label for="subject">Subject</label><br>
+                <input type="text" id="subject" name="subject" size="90">
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <label for="message">Message</label><br>
+                <textarea id="message" name="message" rows="5" cols="90"></textarea>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <input type="submit" value="Send Message">
+              </td>
+            </tr>
+          </table>
+        </form>
+      </td>
+    </tr>
+  </table>
+  <table width="100%" bgcolor="#202040" cellpadding="20" style="color:white;">
+    <tr>
+
+      <td width="25%" valign="top">
+        <h2>📘 AKademy</h2>
+        <p>
+          Join thousands of learners who’ve transformed their skills with our HTML Course, led by expert instructor
+          Mosh. Explore what our students are saying, check out the course syllabus, and watch the intro video to see
+          why this is the perfect step for you!
+        </p>
+      </td>
+
+
+      <td width="25%" valign="top">
+        <h3>Newsletter</h3>
+        <form>
+          <input type="text" placeholder="Your Email Address" size="25">
+          <input type="submit" value="Sign Up">
+        </form>
+      </td>
+
+
+      <td width="20%" valign="top">
+        <h3>Get In Touch</h3>
+        <p>📍 Yelahanka,Bengaluru</p>
+        <p>📞 +91 9391128044</p>
+        <p>✉️ info@example.com</p>
+        <p>
+          🐦 📘 💼 📷
+        </p>
+      </td>
+
+
+      <td width="15%" valign="top">
+        <h3>Our Materials</h3>
+        <ul>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="js.html">JS</a></li>
+          <li><a href="java.html">JAVA</a></li>
+          <li><a href="python.html">PYTHON</a></li>
+          <li><a href="c.html">C</a></li>
+        </ul>
+      </td>
+
+
+
+      <td width="15%" valign="top">
+        <h3>Quick Links</h3>
+        <ul>
+          <li>Privacy Policy</li>
+          <li>Terms & Conditions</li>
+          <li>Regular FAQs</li>
+          <li>Help & Support</li>
+          <li>Contact</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>
